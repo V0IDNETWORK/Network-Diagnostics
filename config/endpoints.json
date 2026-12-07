@@ -1,0 +1,3516 @@
+{
+  "schema_version": 2,
+  "description": "Curated public developer-service endpoints from official product sites and vendor documentation. Representative coverage only; this catalog is configurable and not exhaustive.",
+  "endpoints": [
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Search",
+      "url": "https://www.google.com/generate_204",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Search.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLEAPIS",
+      "name": "Google APIs",
+      "url": "https://www.googleapis.com/discovery/v1/apis",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google APIs.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Developers",
+      "url": "https://developers.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Developers.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Cloud",
+      "url": "https://cloud.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Cloud.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Cloud API",
+      "url": "https://cloud.google.com/apis",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Cloud API.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "PKG",
+      "name": "Google Artifact Registry",
+      "url": "https://pkg.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Artifact Registry.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GCR",
+      "name": "Google Container Registry",
+      "url": "https://gcr.io/v2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Container Registry.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLEAPIS",
+      "name": "Google Fonts API",
+      "url": "https://fonts.googleapis.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Fonts API.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GSTATIC",
+      "name": "Google Fonts CDN",
+      "url": "https://fonts.gstatic.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Fonts CDN.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLEAPIS",
+      "name": "Google Storage",
+      "url": "https://storage.googleapis.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Storage.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google download host",
+      "url": "https://dl.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google download host.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "ANDROID",
+      "name": "Android Developers",
+      "url": "https://developer.android.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Android Developers.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Android SDK repository",
+      "url": "https://dl.google.com/android/repository/repository2-1.xml",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Android SDK repository.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Android Maven",
+      "url": "https://maven.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Android Maven.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLESOURCE",
+      "name": "Android source",
+      "url": "https://android.googlesource.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Android source.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Firebase",
+      "url": "https://firebase.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Firebase.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLEAPIS",
+      "name": "Firebase API",
+      "url": "https://firebase.googleapis.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Firebase API.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "FIREBASEAPP",
+      "name": "Firebase Hosting",
+      "url": "https://firebaseapp.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Firebase Hosting.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLEAPIS",
+      "name": "Firebase Storage",
+      "url": "https://firebasestorage.googleapis.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Firebase Storage.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Play Developer",
+      "url": "https://play.google.com/console/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Play Developer.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Play services",
+      "url": "https://play.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Play services.",
+      "enabled": true
+    },
+    {
+      "category": "Google, Android & Firebase",
+      "provider": "GOOGLE",
+      "name": "Google Identity",
+      "url": "https://accounts.google.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Identity.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "FLUTTER",
+      "name": "Flutter",
+      "url": "https://flutter.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Flutter.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "FLUTTER",
+      "name": "Flutter docs",
+      "url": "https://docs.flutter.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Flutter docs.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "GOOGLEAPIS",
+      "name": "Flutter SDK releases",
+      "url": "https://storage.googleapis.com/flutter_infra_release/releases/releases_windows.json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Flutter SDK releases.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "GOOGLEAPIS",
+      "name": "Flutter archive",
+      "url": "https://storage.googleapis.com/flutter_infra_release/releases/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Flutter archive.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "DART",
+      "name": "Dart",
+      "url": "https://dart.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Dart.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "DART",
+      "name": "Dart API docs",
+      "url": "https://api.dart.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Dart API docs.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "PUB",
+      "name": "pub.dev",
+      "url": "https://pub.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for pub.dev.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "PUB",
+      "name": "pub.dev package API",
+      "url": "https://pub.dev/api/packages/http",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for pub.dev package API.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "FLUTTER",
+      "name": "Flutter API docs",
+      "url": "https://api.flutter.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Flutter API docs.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "FLUTTER-IO",
+      "name": "Flutter China mirror domain",
+      "url": "https://storage.flutter-io.cn/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Flutter China mirror domain.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "COCOAPODS",
+      "name": "CocoaPods",
+      "url": "https://cocoapods.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for CocoaPods.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "COCOAPODS",
+      "name": "CocoaPods CDN",
+      "url": "https://cdn.cocoapods.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for CocoaPods CDN.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "SWIFT",
+      "name": "Swift.org",
+      "url": "https://swift.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Swift.org.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "SWIFTPACKAGEINDEX",
+      "name": "Swift package index",
+      "url": "https://swiftpackageindex.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Swift package index.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "KOTLINLANG",
+      "name": "Kotlin",
+      "url": "https://kotlinlang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kotlin.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "GITHUB",
+      "name": "Kotlin compiler releases",
+      "url": "https://github.com/JetBrains/kotlin/releases",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kotlin compiler releases.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "JETBRAINS",
+      "name": "JetBrains",
+      "url": "https://www.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for JetBrains.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NODEJS",
+      "name": "Node.js",
+      "url": "https://nodejs.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Node.js.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NODEJS",
+      "name": "Node.js release index",
+      "url": "https://nodejs.org/dist/index.json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Node.js release index.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NPMJS",
+      "name": "npm registry",
+      "url": "https://registry.npmjs.org/-/ping",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for npm registry.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NPMJS",
+      "name": "npm website",
+      "url": "https://www.npmjs.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for npm website.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NPMJS",
+      "name": "npm package metadata",
+      "url": "https://registry.npmjs.org/react/latest",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for npm package metadata.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "YARNPKG",
+      "name": "Yarn registry",
+      "url": "https://registry.yarnpkg.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Yarn registry.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "YARNPKG",
+      "name": "Yarn website",
+      "url": "https://yarnpkg.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Yarn website.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "PNPM",
+      "name": "pnpm",
+      "url": "https://pnpm.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for pnpm.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "BUN",
+      "name": "Bun",
+      "url": "https://bun.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Bun.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "BUN",
+      "name": "Bun install host",
+      "url": "https://bun.sh/install",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Bun install host.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "DENO",
+      "name": "Deno",
+      "url": "https://deno.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Deno.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "VITE",
+      "name": "Vite",
+      "url": "https://vite.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vite.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NEXTJS",
+      "name": "Next.js",
+      "url": "https://nextjs.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Next.js.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "REACT",
+      "name": "React",
+      "url": "https://react.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for React.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "VUEJS",
+      "name": "Vue",
+      "url": "https://vuejs.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vue.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "ANGULAR",
+      "name": "Angular",
+      "url": "https://angular.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Angular.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "SVELTE",
+      "name": "Svelte",
+      "url": "https://svelte.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Svelte.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "ASTRO",
+      "name": "Astro",
+      "url": "https://astro.build/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Astro.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "NUXT",
+      "name": "Nuxt",
+      "url": "https://nuxt.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Nuxt.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "TAILWINDCSS",
+      "name": "Tailwind CSS",
+      "url": "https://tailwindcss.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Tailwind CSS.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "POSTCSS",
+      "name": "PostCSS",
+      "url": "https://postcss.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PostCSS.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "BABELJS",
+      "name": "Babel",
+      "url": "https://babeljs.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Babel.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "TYPESCRIPTLANG",
+      "name": "TypeScript",
+      "url": "https://www.typescriptlang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for TypeScript.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "ESLINT",
+      "name": "ESLint",
+      "url": "https://eslint.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for ESLint.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "PRETTIER",
+      "name": "Prettier",
+      "url": "https://prettier.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Prettier.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "JS",
+      "name": "Webpack",
+      "url": "https://webpack.js.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Webpack.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "ROLLUPJS",
+      "name": "Rollup",
+      "url": "https://rollupjs.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Rollup.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "GITHUB",
+      "name": "esbuild",
+      "url": "https://esbuild.github.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for esbuild.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "TURBO",
+      "name": "Turbopack docs",
+      "url": "https://turbo.build/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Turbopack docs.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "SHADCN",
+      "name": "shadcn",
+      "url": "https://ui.shadcn.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for shadcn.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "RADIX-UI",
+      "name": "Radix UI",
+      "url": "https://www.radix-ui.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Radix UI.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "MUI",
+      "name": "MUI",
+      "url": "https://mui.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MUI.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "CHAKRA-UI",
+      "name": "Chakra UI",
+      "url": "https://chakra-ui.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Chakra UI.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "MOTION",
+      "name": "Framer Motion",
+      "url": "https://motion.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Framer Motion.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "THREEJS",
+      "name": "Three.js",
+      "url": "https://threejs.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Three.js.",
+      "enabled": true
+    },
+    {
+      "category": "Node.js, JavaScript & frontend",
+      "provider": "WEBASSEMBLY",
+      "name": "WebAssembly",
+      "url": "https://webassembly.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for WebAssembly.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYTHON",
+      "name": "Python",
+      "url": "https://www.python.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Python.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYPI",
+      "name": "PyPI",
+      "url": "https://pypi.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PyPI.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYPI",
+      "name": "PyPI JSON API",
+      "url": "https://pypi.org/pypi/requests/json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PyPI JSON API.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYTHONHOSTED",
+      "name": "Python package file CDN",
+      "url": "https://files.pythonhosted.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Python package file CDN.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYTHON",
+      "name": "Python documentation",
+      "url": "https://docs.python.org/3/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Python documentation.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "GITHUB",
+      "name": "Python GitHub",
+      "url": "https://github.com/python/cpython",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Python GitHub.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "ASTRAL",
+      "name": "uv",
+      "url": "https://docs.astral.sh/uv/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for uv.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYTHON-POETRY",
+      "name": "Poetry",
+      "url": "https://python-poetry.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Poetry.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "CONDA",
+      "name": "Conda",
+      "url": "https://conda.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Conda.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "ANACONDA",
+      "name": "Anaconda",
+      "url": "https://www.anaconda.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Anaconda.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "CONDA-FORGE",
+      "name": "conda-forge",
+      "url": "https://conda-forge.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for conda-forge.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "JUPYTER",
+      "name": "Jupyter",
+      "url": "https://jupyter.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Jupyter.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYPI",
+      "name": "Jupyter package index",
+      "url": "https://pypi.org/project/jupyter/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Jupyter package index.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "NUMPY",
+      "name": "NumPy",
+      "url": "https://numpy.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NumPy.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYDATA",
+      "name": "pandas",
+      "url": "https://pandas.pydata.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for pandas.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "SCIPY",
+      "name": "SciPy",
+      "url": "https://scipy.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for SciPy.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYTORCH",
+      "name": "PyTorch",
+      "url": "https://pytorch.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PyTorch.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "PYTORCH",
+      "name": "PyTorch download host",
+      "url": "https://download.pytorch.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PyTorch download host.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "TENSORFLOW",
+      "name": "TensorFlow",
+      "url": "https://www.tensorflow.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for TensorFlow.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "KERAS",
+      "name": "Keras",
+      "url": "https://keras.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Keras.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "HUGGINGFACE",
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hugging Face.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "HF",
+      "name": "Hugging Face model hub",
+      "url": "https://hf.co/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hugging Face model hub.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "HUGGINGFACE",
+      "name": "Hugging Face CDN",
+      "url": "https://cdn-lfs.huggingface.co/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hugging Face CDN.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "OLLAMA",
+      "name": "Ollama",
+      "url": "https://ollama.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Ollama.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "OPENAI",
+      "name": "OpenAI API host",
+      "url": "https://api.openai.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenAI API host.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "ANTHROPIC",
+      "name": "Anthropic API host",
+      "url": "https://api.anthropic.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Anthropic API host.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "GOOGLEAPIS",
+      "name": "Google Gemini API",
+      "url": "https://generativelanguage.googleapis.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Gemini API.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "GROQ",
+      "name": "Groq API",
+      "url": "https://api.groq.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Groq API.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "COHERE",
+      "name": "Cohere API",
+      "url": "https://api.cohere.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Cohere API.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "MISTRAL",
+      "name": "Mistral API",
+      "url": "https://api.mistral.ai/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Mistral API.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "REPLICATE",
+      "name": "Replicate",
+      "url": "https://replicate.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Replicate.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "KAGGLE",
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kaggle.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "WANDB",
+      "name": "Weights & Biases",
+      "url": "https://wandb.ai/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Weights & Biases.",
+      "enabled": true
+    },
+    {
+      "category": "Python, data science & AI tooling",
+      "provider": "MLFLOW",
+      "name": "MLflow",
+      "url": "https://mlflow.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MLflow.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GIT-SCM",
+      "name": "Git",
+      "url": "https://git-scm.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Git.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUB",
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUB",
+      "name": "GitHub API",
+      "url": "https://api.github.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub API.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUBUSERCONTENT",
+      "name": "GitHub raw",
+      "url": "https://raw.githubusercontent.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub raw.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUB",
+      "name": "GitHub codeload",
+      "url": "https://codeload.github.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub codeload.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUBUSERCONTENT",
+      "name": "GitHub release objects",
+      "url": "https://objects.githubusercontent.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub release objects.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GHCR",
+      "name": "GitHub Packages",
+      "url": "https://ghcr.io/v2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub Packages.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUB",
+      "name": "GitHub Pages",
+      "url": "https://pages.github.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub Pages.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITLAB",
+      "name": "GitLab",
+      "url": "https://gitlab.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitLab.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITLAB",
+      "name": "GitLab API",
+      "url": "https://gitlab.com/api/v4/version",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitLab API.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITLAB",
+      "name": "GitLab registry",
+      "url": "https://registry.gitlab.com/v2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitLab registry.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "BITBUCKET",
+      "name": "Bitbucket",
+      "url": "https://bitbucket.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Bitbucket.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "CODEBERG",
+      "name": "Codeberg",
+      "url": "https://codeberg.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Codeberg.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "SOURCEFORGE",
+      "name": "SourceForge",
+      "url": "https://sourceforge.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for SourceForge.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITEA",
+      "name": "Gitea",
+      "url": "https://gitea.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gitea.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITEE",
+      "name": "Gitee",
+      "url": "https://gitee.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gitee.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GERRITCODEREVIEW",
+      "name": "Gerrit",
+      "url": "https://www.gerritcodereview.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gerrit.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "LAUNCHPAD",
+      "name": "Launchpad",
+      "url": "https://launchpad.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Launchpad.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITKRAKEN",
+      "name": "GitKraken",
+      "url": "https://www.gitkraken.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitKraken.",
+      "enabled": true
+    },
+    {
+      "category": "Git, source control & collaboration",
+      "provider": "GITHUB",
+      "name": "GitHub Copilot",
+      "url": "https://copilot.github.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitHub Copilot.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "APACHE",
+      "name": "Maven Central",
+      "url": "https://repo.maven.apache.org/maven2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Maven Central.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "MAVEN",
+      "name": "Maven Central search",
+      "url": "https://search.maven.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Maven Central search.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "GRADLE",
+      "name": "Gradle",
+      "url": "https://gradle.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gradle.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "GRADLE",
+      "name": "Gradle distributions",
+      "url": "https://services.gradle.org/distributions/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gradle distributions.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "GRADLE",
+      "name": "Gradle plugin portal",
+      "url": "https://plugins.gradle.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gradle plugin portal.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "JITPACK",
+      "name": "JitPack",
+      "url": "https://jitpack.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for JitPack.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "SONATYPE",
+      "name": "Sonatype",
+      "url": "https://www.sonatype.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Sonatype.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "JETBRAINS",
+      "name": "JetBrains Space",
+      "url": "https://www.jetbrains.com/space/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for JetBrains Space.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "NUGET",
+      "name": "NuGet",
+      "url": "https://www.nuget.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NuGet.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "NUGET",
+      "name": "NuGet v3 API",
+      "url": "https://api.nuget.org/v3/index.json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NuGet v3 API.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "MICROSOFT",
+      "name": ".NET",
+      "url": "https://dotnet.microsoft.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for .NET.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "WINDOWS",
+      "name": ".NET download metadata",
+      "url": "https://dotnetcli.blob.core.windows.net/dotnet/release-metadata/releases-index.json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for .NET download metadata.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "MICROSOFT",
+      "name": "Visual Studio",
+      "url": "https://visualstudio.microsoft.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Visual Studio.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "MICROSOFT",
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Microsoft Learn.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "POWERSHELLGALLERY",
+      "name": "PowerShell Gallery",
+      "url": "https://www.powershellgallery.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PowerShell Gallery.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "CHOCOLATEY",
+      "name": "Chocolatey",
+      "url": "https://community.chocolatey.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Chocolatey.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "GITHUB",
+      "name": "Winget community repo",
+      "url": "https://github.com/microsoft/winget-pkgs",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Winget community repo.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "SCOOP",
+      "name": "Scoop",
+      "url": "https://scoop.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Scoop.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "MSYS2",
+      "name": "Msys2",
+      "url": "https://www.msys2.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Msys2.",
+      "enabled": true
+    },
+    {
+      "category": "Java, Kotlin, Gradle & .NET",
+      "provider": "CYGWIN",
+      "name": "Cygwin",
+      "url": "https://www.cygwin.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Cygwin.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "PACKAGIST",
+      "name": "Packagist",
+      "url": "https://packagist.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Packagist.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "PACKAGIST",
+      "name": "Composer packages",
+      "url": "https://repo.packagist.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Composer packages.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "PHP",
+      "name": "PHP",
+      "url": "https://www.php.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PHP.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "RUBYGEMS",
+      "name": "RubyGems",
+      "url": "https://rubygems.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for RubyGems.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "RUBYGEMS",
+      "name": "RubyGems API",
+      "url": "https://rubygems.org/api/v1/gems/rails.json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for RubyGems API.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "RUBY-LANG",
+      "name": "Ruby",
+      "url": "https://www.ruby-lang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Ruby.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "RUST-LANG",
+      "name": "Rust",
+      "url": "https://www.rust-lang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Rust.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "CRATES",
+      "name": "crates.io",
+      "url": "https://crates.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for crates.io.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "RUST-LANG",
+      "name": "Rust static downloads",
+      "url": "https://static.rust-lang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Rust static downloads.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "GO",
+      "name": "Go",
+      "url": "https://go.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Go.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "GOLANG",
+      "name": "Go module proxy",
+      "url": "https://proxy.golang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Go module proxy.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "GOLANG",
+      "name": "Go checksum database",
+      "url": "https://sum.golang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Go checksum database.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "HEX",
+      "name": "Hex.pm",
+      "url": "https://hex.pm/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hex.pm.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "ELIXIR-LANG",
+      "name": "Elixir",
+      "url": "https://elixir-lang.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Elixir.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "HASKELL",
+      "name": "Hackage",
+      "url": "https://hackage.haskell.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hackage.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "HASKELL",
+      "name": "Haskell",
+      "url": "https://www.haskell.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Haskell.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "CPAN",
+      "name": "CPAN",
+      "url": "https://www.cpan.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for CPAN.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "DENO",
+      "name": "Deno third-party modules",
+      "url": "https://deno.land/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Deno third-party modules.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "BREW",
+      "name": "Homebrew",
+      "url": "https://brew.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Homebrew.",
+      "enabled": true
+    },
+    {
+      "category": "PHP, Ruby, Rust, Go & other ecosystems",
+      "provider": "LINUXBREW",
+      "name": "Linuxbrew",
+      "url": "https://linuxbrew.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Linuxbrew.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "DOCKER",
+      "name": "Docker Hub",
+      "url": "https://hub.docker.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Docker Hub.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "DOCKER",
+      "name": "Docker Registry API",
+      "url": "https://registry-1.docker.io/v2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Docker Registry API.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "DOCKER",
+      "name": "Docker docs",
+      "url": "https://docs.docker.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Docker docs.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "DOCKER",
+      "name": "Docker engine downloads",
+      "url": "https://download.docker.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Docker engine downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "DOCKER",
+      "name": "Docker Desktop",
+      "url": "https://www.docker.com/products/docker-desktop/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Docker Desktop.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "QUAY",
+      "name": "Quay.io",
+      "url": "https://quay.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Quay.io.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "REDHAT",
+      "name": "Red Hat registry",
+      "url": "https://registry.redhat.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Red Hat registry.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "PKG",
+      "name": "Google Artifact Registry",
+      "url": "https://us-docker.pkg.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Google Artifact Registry.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "MICROSOFT",
+      "name": "Microsoft Container Registry",
+      "url": "https://mcr.microsoft.com/v2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Microsoft Container Registry.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "ECR",
+      "name": "Amazon ECR Public",
+      "url": "https://public.ecr.aws/v2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Amazon ECR Public.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "KUBERNETES",
+      "name": "Kubernetes",
+      "url": "https://kubernetes.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kubernetes.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "K8S",
+      "name": "Kubernetes downloads",
+      "url": "https://dl.k8s.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kubernetes downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "HELM",
+      "name": "Helm",
+      "url": "https://helm.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Helm.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "HASHICORP",
+      "name": "Terraform",
+      "url": "https://developer.hashicorp.com/terraform",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Terraform.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "HASHICORP",
+      "name": "HashiCorp releases",
+      "url": "https://releases.hashicorp.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for HashiCorp releases.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "HASHICORP",
+      "name": "Vagrant",
+      "url": "https://developer.hashicorp.com/vagrant",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vagrant.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "ANSIBLE",
+      "name": "Ansible",
+      "url": "https://docs.ansible.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Ansible.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "HASHICORP",
+      "name": "Packer",
+      "url": "https://developer.hashicorp.com/packer",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Packer.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "PULUMI",
+      "name": "Pulumi",
+      "url": "https://www.pulumi.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Pulumi.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "OPENTOFU",
+      "name": "OpenTofu",
+      "url": "https://opentofu.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenTofu.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "PODMAN",
+      "name": "Podman",
+      "url": "https://podman.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Podman.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "BUILDAH",
+      "name": "Buildah",
+      "url": "https://buildah.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Buildah.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "VIRTUALBOX",
+      "name": "VirtualBox",
+      "url": "https://www.virtualbox.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for VirtualBox.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "VMWARE",
+      "name": "VMware",
+      "url": "https://www.vmware.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for VMware.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "PROXMOX",
+      "name": "Proxmox",
+      "url": "https://www.proxmox.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Proxmox.",
+      "enabled": true
+    },
+    {
+      "category": "Containers, virtualization & infrastructure",
+      "provider": "NVIDIA",
+      "name": "NVIDIA NGC",
+      "url": "https://ngc.nvidia.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NVIDIA NGC.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AMAZON",
+      "name": "AWS",
+      "url": "https://aws.amazon.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AWS.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AMAZONAWS",
+      "name": "AWS S3",
+      "url": "https://s3.amazonaws.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AWS S3.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AWSSTATIC",
+      "name": "AWS CloudFront",
+      "url": "https://d1.awsstatic.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AWS CloudFront.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "ECR",
+      "name": "AWS ECR",
+      "url": "https://gallery.ecr.aws/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AWS ECR.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AMAZON",
+      "name": "AWS docs",
+      "url": "https://docs.aws.amazon.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AWS docs.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "MICROSOFT",
+      "name": "Azure",
+      "url": "https://azure.microsoft.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Azure.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AZURE",
+      "name": "Azure management API",
+      "url": "https://management.azure.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Azure management API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "WINDOWS",
+      "name": "Azure Blob",
+      "url": "https://blob.core.windows.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Azure Blob.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AZUREEDGE",
+      "name": "Azure Edge",
+      "url": "https://azureedge.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Azure Edge.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AZURE",
+      "name": "Azure DevOps",
+      "url": "https://dev.azure.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Azure DevOps.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "CLOUDFLARE",
+      "name": "Cloudflare",
+      "url": "https://www.cloudflare.com/cdn-cgi/trace",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Cloudflare.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "CLOUDFLARE",
+      "name": "Cloudflare docs",
+      "url": "https://developers.cloudflare.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Cloudflare docs.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "CLOUDFLARE",
+      "name": "Cloudflare R2 docs",
+      "url": "https://developers.cloudflare.com/r2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Cloudflare R2 docs.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "DIGITALOCEAN",
+      "name": "DigitalOcean",
+      "url": "https://www.digitalocean.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DigitalOcean.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "DIGITALOCEANSPACES",
+      "name": "DigitalOcean Spaces",
+      "url": "https://nyc3.digitaloceanspaces.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DigitalOcean Spaces.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "DIGITALOCEAN",
+      "name": "DigitalOcean registry",
+      "url": "https://registry.digitalocean.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DigitalOcean registry.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "HETZNER",
+      "name": "Hetzner",
+      "url": "https://www.hetzner.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hetzner.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "HETZNER",
+      "name": "Hetzner Cloud API",
+      "url": "https://api.hetzner.cloud/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hetzner Cloud API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "OVHCLOUD",
+      "name": "OVHcloud",
+      "url": "https://www.ovhcloud.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OVHcloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "OVH",
+      "name": "OVH API",
+      "url": "https://eu.api.ovh.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OVH API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "AKAMAI",
+      "name": "Akamai",
+      "url": "https://www.akamai.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Akamai.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "LINODE",
+      "name": "Linode",
+      "url": "https://www.linode.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Linode.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "VULTR",
+      "name": "Vultr",
+      "url": "https://www.vultr.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vultr.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "VULTR",
+      "name": "Vultr API",
+      "url": "https://api.vultr.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vultr API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "ORACLE",
+      "name": "Oracle Cloud",
+      "url": "https://www.oracle.com/cloud/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Oracle Cloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "ORACLECLOUD",
+      "name": "Oracle Cloud API",
+      "url": "https://iaas.eu-frankfurt-1.oraclecloud.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Oracle Cloud API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "ALIBABACLOUD",
+      "name": "Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Alibaba Cloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "TENCENTCLOUD",
+      "name": "Tencent Cloud",
+      "url": "https://www.tencentcloud.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Tencent Cloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "HUAWEICLOUD",
+      "name": "Huawei Cloud",
+      "url": "https://www.huaweicloud.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Huawei Cloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "IBM",
+      "name": "IBM Cloud",
+      "url": "https://www.ibm.com/cloud",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for IBM Cloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "SCALEWAY",
+      "name": "Scaleway",
+      "url": "https://www.scaleway.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Scaleway.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "SCALEWAY",
+      "name": "Scaleway API",
+      "url": "https://api.scaleway.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Scaleway API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "LEASEWEB",
+      "name": "Leaseweb",
+      "url": "https://www.leaseweb.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Leaseweb.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "IONOS",
+      "name": "IONOS",
+      "url": "https://www.ionos.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for IONOS.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "CONTABO",
+      "name": "Contabo",
+      "url": "https://contabo.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Contabo.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "UPCLOUD",
+      "name": "UpCloud",
+      "url": "https://upcloud.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for UpCloud.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "RENDER",
+      "name": "Render",
+      "url": "https://render.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Render.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "FLY",
+      "name": "Fly.io",
+      "url": "https://fly.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Fly.io.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "RAILWAY",
+      "name": "Railway",
+      "url": "https://railway.app/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Railway.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "VERCEL",
+      "name": "Vercel",
+      "url": "https://vercel.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vercel.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "NETLIFY",
+      "name": "Netlify",
+      "url": "https://www.netlify.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Netlify.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "HEROKU",
+      "name": "Heroku",
+      "url": "https://www.heroku.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Heroku.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "PLATFORM",
+      "name": "Platform.sh",
+      "url": "https://platform.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Platform.sh.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "SUPABASE",
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Supabase.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "SUPABASE",
+      "name": "Supabase API",
+      "url": "https://api.supabase.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Supabase API.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "NEON",
+      "name": "Neon",
+      "url": "https://neon.tech/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Neon.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "PLANETSCALE",
+      "name": "PlanetScale",
+      "url": "https://planetscale.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PlanetScale.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "MONGODB",
+      "name": "MongoDB Atlas",
+      "url": "https://www.mongodb.com/atlas",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MongoDB Atlas.",
+      "enabled": true
+    },
+    {
+      "category": "Cloud, VPS, object storage & data centers",
+      "provider": "COCKROACHLABS",
+      "name": "CockroachDB",
+      "url": "https://www.cockroachlabs.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for CockroachDB.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "JSDELIVR",
+      "name": "jsDelivr",
+      "url": "https://cdn.jsdelivr.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for jsDelivr.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "UNPKG",
+      "name": "unpkg",
+      "url": "https://unpkg.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for unpkg.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "CLOUDFLARE",
+      "name": "cdnjs",
+      "url": "https://cdnjs.cloudflare.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for cdnjs.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "FASTLY",
+      "name": "Fastly",
+      "url": "https://www.fastly.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Fastly.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "BUNNY",
+      "name": "Bunny CDN",
+      "url": "https://bunny.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Bunny CDN.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "KEYCDN",
+      "name": "KeyCDN",
+      "url": "https://www.keycdn.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for KeyCDN.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "GCORE",
+      "name": "Gcore",
+      "url": "https://gcore.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gcore.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "LETSENCRYPT",
+      "name": "Let's Encrypt",
+      "url": "https://letsencrypt.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Let's Encrypt.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "ZEROSSL",
+      "name": "ZeroSSL",
+      "url": "https://zerossl.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for ZeroSSL.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "GLOBALSIGN",
+      "name": "GlobalSign",
+      "url": "https://www.globalsign.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GlobalSign.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "DIGICERT",
+      "name": "DigiCert",
+      "url": "https://www.digicert.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DigiCert.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "SSLLABS",
+      "name": "SSL Labs",
+      "url": "https://www.ssllabs.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for SSL Labs.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "CLOUDFLARE-DNS",
+      "name": "DNS over HTTPS Cloudflare",
+      "url": "https://cloudflare-dns.com/dns-query",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DNS over HTTPS Cloudflare.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "DNS",
+      "name": "DNS over HTTPS Google",
+      "url": "https://dns.google/resolve?name=example.com",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DNS over HTTPS Google.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "QUAD9",
+      "name": "Quad9",
+      "url": "https://www.quad9.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Quad9.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "OPENDNS",
+      "name": "OpenDNS",
+      "url": "https://www.opendns.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenDNS.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "RIPE",
+      "name": "RIPE NCC",
+      "url": "https://www.ripe.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for RIPE NCC.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "APNIC",
+      "name": "APNIC",
+      "url": "https://www.apnic.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for APNIC.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "ARIN",
+      "name": "ARIN",
+      "url": "https://www.arin.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for ARIN.",
+      "enabled": true
+    },
+    {
+      "category": "CDN, DNS, certificates & networking",
+      "provider": "ICANN",
+      "name": "ICANN",
+      "url": "https://www.icann.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for ICANN.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "POSTGRESQL",
+      "name": "PostgreSQL",
+      "url": "https://www.postgresql.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for PostgreSQL.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "MYSQL",
+      "name": "MySQL",
+      "url": "https://www.mysql.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MySQL.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "MARIADB",
+      "name": "MariaDB",
+      "url": "https://mariadb.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MariaDB.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "REDIS",
+      "name": "Redis",
+      "url": "https://redis.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Redis.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "MONGODB",
+      "name": "MongoDB",
+      "url": "https://www.mongodb.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MongoDB.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "SQLITE",
+      "name": "SQLite",
+      "url": "https://sqlite.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for SQLite.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "CLICKHOUSE",
+      "name": "ClickHouse",
+      "url": "https://clickhouse.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for ClickHouse.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "INFLUXDATA",
+      "name": "InfluxDB",
+      "url": "https://www.influxdata.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for InfluxDB.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "ELASTIC",
+      "name": "Elasticsearch",
+      "url": "https://www.elastic.co/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Elasticsearch.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "OPENSEARCH",
+      "name": "OpenSearch",
+      "url": "https://opensearch.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenSearch.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "APACHE",
+      "name": "Kafka",
+      "url": "https://kafka.apache.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kafka.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "RABBITMQ",
+      "name": "RabbitMQ",
+      "url": "https://www.rabbitmq.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for RabbitMQ.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "NATS",
+      "name": "NATS",
+      "url": "https://nats.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NATS.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "EMQX",
+      "name": "EMQX",
+      "url": "https://www.emqx.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for EMQX.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "GRAFANA",
+      "name": "Grafana",
+      "url": "https://grafana.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Grafana.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "PROMETHEUS",
+      "name": "Prometheus",
+      "url": "https://prometheus.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Prometheus.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "SENTRY",
+      "name": "Sentry",
+      "url": "https://sentry.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Sentry.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "DATADOGHQ",
+      "name": "Datadog",
+      "url": "https://www.datadoghq.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Datadog.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "NEWRELIC",
+      "name": "New Relic",
+      "url": "https://newrelic.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for New Relic.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "OPENTELEMETRY",
+      "name": "OpenTelemetry",
+      "url": "https://opentelemetry.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenTelemetry.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "POSTMAN",
+      "name": "Postman",
+      "url": "https://www.postman.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Postman.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "INSOMNIA",
+      "name": "Insomnia",
+      "url": "https://insomnia.rest/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Insomnia.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "SWAGGER",
+      "name": "Swagger",
+      "url": "https://swagger.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Swagger.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "OPENAPIS",
+      "name": "OpenAPI Initiative",
+      "url": "https://www.openapis.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenAPI Initiative.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "STRIPE",
+      "name": "Stripe",
+      "url": "https://stripe.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Stripe.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "STRIPE",
+      "name": "Stripe API",
+      "url": "https://api.stripe.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Stripe API.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "TWILIO",
+      "name": "Twilio",
+      "url": "https://www.twilio.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Twilio.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "SENDGRID",
+      "name": "SendGrid",
+      "url": "https://sendgrid.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for SendGrid.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "MAILGUN",
+      "name": "Mailgun",
+      "url": "https://www.mailgun.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Mailgun.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "TELEGRAM",
+      "name": "Telegram",
+      "url": "https://telegram.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Telegram.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "TELEGRAM",
+      "name": "Telegram Bot API",
+      "url": "https://api.telegram.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Telegram Bot API.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "DISCORD",
+      "name": "Discord",
+      "url": "https://discord.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Discord.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "DISCORD",
+      "name": "Discord API",
+      "url": "https://discord.com/api/v10",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Discord API.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "SLACK",
+      "name": "Slack API",
+      "url": "https://slack.com/api/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Slack API.",
+      "enabled": true
+    },
+    {
+      "category": "Databases, messaging, observability & developer APIs",
+      "provider": "TRELLO",
+      "name": "Trello API",
+      "url": "https://api.trello.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Trello API.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "UBUNTU",
+      "name": "Ubuntu",
+      "url": "https://ubuntu.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Ubuntu.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "UBUNTU",
+      "name": "Ubuntu archive",
+      "url": "https://archive.ubuntu.com/ubuntu/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Ubuntu archive.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "DEBIAN",
+      "name": "Debian",
+      "url": "https://www.debian.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Debian.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "DEBIAN",
+      "name": "Debian packages",
+      "url": "https://deb.debian.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Debian packages.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "FEDORAPROJECT",
+      "name": "Fedora",
+      "url": "https://fedoraproject.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Fedora.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "FEDORAPROJECT",
+      "name": "Fedora mirrors",
+      "url": "https://download.fedoraproject.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Fedora mirrors.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "ARCHLINUX",
+      "name": "Arch Linux",
+      "url": "https://archlinux.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Arch Linux.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "PKGBUILD",
+      "name": "Arch package repository",
+      "url": "https://geo.mirror.pkgbuild.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Arch package repository.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "ALPINELINUX",
+      "name": "Alpine Linux",
+      "url": "https://alpinelinux.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Alpine Linux.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "ALPINELINUX",
+      "name": "Alpine packages",
+      "url": "https://dl-cdn.alpinelinux.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Alpine packages.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "KALI",
+      "name": "Kali Linux",
+      "url": "https://www.kali.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Kali Linux.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "KERNEL",
+      "name": "Linux kernel",
+      "url": "https://www.kernel.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Linux kernel.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "GNU",
+      "name": "GNU",
+      "url": "https://www.gnu.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GNU.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "APACHE",
+      "name": "Apache",
+      "url": "https://www.apache.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Apache.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "ECLIPSE",
+      "name": "Eclipse Foundation",
+      "url": "https://www.eclipse.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Eclipse Foundation.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "FREEBSD",
+      "name": "FreeBSD",
+      "url": "https://www.freebsd.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for FreeBSD.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "OPENBSD",
+      "name": "OpenBSD",
+      "url": "https://www.openbsd.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OpenBSD.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "NIXOS",
+      "name": "NixOS",
+      "url": "https://nixos.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NixOS.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "NIXOS",
+      "name": "Nix packages",
+      "url": "https://cache.nixos.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Nix packages.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "GENTOO",
+      "name": "Gentoo",
+      "url": "https://www.gentoo.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Gentoo.",
+      "enabled": true
+    },
+    {
+      "category": "Linux distributions & open-source mirrors",
+      "provider": "SR",
+      "name": "Sourcehut",
+      "url": "https://sr.ht/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Sourcehut.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "UNITY",
+      "name": "Unity",
+      "url": "https://unity.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Unity.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "UNITY3D",
+      "name": "Unity download",
+      "url": "https://download.unity3d.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Unity download.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "UNREALENGINE",
+      "name": "Unreal Engine",
+      "url": "https://www.unrealengine.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Unreal Engine.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "EPICGAMES",
+      "name": "Epic Games",
+      "url": "https://store.epicgames.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Epic Games.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "GODOTENGINE",
+      "name": "Godot",
+      "url": "https://godotengine.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Godot.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "TUXFAMILY",
+      "name": "Godot downloads",
+      "url": "https://downloads.tuxfamily.org/godotengine/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Godot downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "BLENDER",
+      "name": "Blender",
+      "url": "https://www.blender.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Blender.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "BLENDER",
+      "name": "Blender downloads",
+      "url": "https://download.blender.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Blender downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "KHRONOS",
+      "name": "Khronos",
+      "url": "https://www.khronos.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Khronos.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "LUNARG",
+      "name": "Vulkan SDK",
+      "url": "https://vulkan.lunarg.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Vulkan SDK.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "NVIDIA",
+      "name": "NVIDIA Developer",
+      "url": "https://developer.nvidia.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NVIDIA Developer.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "NVIDIA",
+      "name": "NVIDIA CUDA downloads",
+      "url": "https://developer.download.nvidia.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NVIDIA CUDA downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "GPUOPEN",
+      "name": "AMD GPUOpen",
+      "url": "https://gpuopen.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AMD GPUOpen.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "AMD",
+      "name": "AMD Developer",
+      "url": "https://www.amd.com/en/developer.html",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for AMD Developer.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "INTEL",
+      "name": "Intel Developer",
+      "url": "https://www.intel.com/content/www/us/en/developer/overview.html",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Intel Developer.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "MICROSOFT",
+      "name": "DirectX",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/directx",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for DirectX.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "MICROSOFT",
+      "name": "Microsoft DirectX downloads",
+      "url": "https://www.microsoft.com/en-us/download",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Microsoft DirectX downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "STEAMGAMES",
+      "name": "Steamworks",
+      "url": "https://partner.steamgames.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Steamworks.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "STEAMPOWERED",
+      "name": "Steam store",
+      "url": "https://store.steampowered.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Steam store.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "ITCH",
+      "name": "itch.io",
+      "url": "https://itch.io/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for itch.io.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "LOVE2D",
+      "name": "LÖVE",
+      "url": "https://love2d.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for LÖVE.",
+      "enabled": true
+    },
+    {
+      "category": "Game development, graphics & hardware SDKs",
+      "provider": "MONOGAME",
+      "name": "MonoGame",
+      "url": "https://monogame.net/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MonoGame.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "MOZILLA",
+      "name": "MDN",
+      "url": "https://developer.mozilla.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MDN.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "W3",
+      "name": "W3C",
+      "url": "https://www.w3.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for W3C.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "WHATWG",
+      "name": "WHATWG",
+      "url": "https://whatwg.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for WHATWG.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "STACKOVERFLOW",
+      "name": "Stack Overflow",
+      "url": "https://stackoverflow.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Stack Overflow.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "STACKEXCHANGE",
+      "name": "Stack Exchange API",
+      "url": "https://api.stackexchange.com/2.3/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Stack Exchange API.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "DEV",
+      "name": "Dev.to",
+      "url": "https://dev.to/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Dev.to.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "HASHNODE",
+      "name": "Hashnode",
+      "url": "https://hashnode.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hashnode.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "REDDIT",
+      "name": "Reddit",
+      "url": "https://www.reddit.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Reddit.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "YCOMBINATOR",
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Hacker News.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "FREECODECAMP",
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for freeCodeCamp.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "ROADMAP",
+      "name": "Roadmap.sh",
+      "url": "https://roadmap.sh/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Roadmap.sh.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "READTHEDOCS",
+      "name": "Read the Docs",
+      "url": "https://readthedocs.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Read the Docs.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "GITBOOK",
+      "name": "GitBook",
+      "url": "https://www.gitbook.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for GitBook.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "NOTION",
+      "name": "Notion",
+      "url": "https://www.notion.so/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Notion.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "FIGMA",
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Figma.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "CANIUSE",
+      "name": "Can I use",
+      "url": "https://caniuse.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Can I use.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "WEB",
+      "name": "Web.dev",
+      "url": "https://web.dev/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for Web.dev.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "OWASP",
+      "name": "OWASP",
+      "url": "https://owasp.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for OWASP.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "CVE",
+      "name": "CVE",
+      "url": "https://www.cve.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for CVE.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "NIST",
+      "name": "NVD",
+      "url": "https://nvd.nist.gov/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for NVD.",
+      "enabled": true
+    },
+    {
+      "category": "Documentation, education & developer communities",
+      "provider": "MITRE",
+      "name": "MITRE",
+      "url": "https://www.mitre.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public representative endpoint for MITRE.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "FLUTTER",
+      "name": "Flutter Linux release metadata",
+      "url": "https://storage.googleapis.com/flutter_infra_release/releases/releases_linux.json",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official Linux Flutter SDK release metadata.",
+      "enabled": true
+    },
+    {
+      "category": "Flutter, Dart & cross-platform",
+      "provider": "DART",
+      "name": "Dart package API",
+      "url": "https://pub.dev/api/packages/flutter",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public pub.dev package metadata API.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android Studio download and documentation",
+      "url": "https://developer.android.com/studio",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official Android Studio download and documentation portal.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android SDK command-line tools documentation",
+      "url": "https://developer.android.com/tools",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official Android SDK command-line tools documentation.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android SDK repository root",
+      "url": "https://dl.google.com/android/repository/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Google-hosted Android SDK repository distribution root.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android SDK system image metadata",
+      "url": "https://dl.google.com/android/repository/sys-img2-1.xml",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Android SDK system image repository metadata.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android SDK add-on metadata",
+      "url": "https://dl.google.com/android/repository/addons_list-5.xml",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Android SDK add-on repository metadata.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Google Maven repository",
+      "url": "https://dl.google.com/dl/android/maven2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Canonical Google Maven repository used by Android and AndroidX dependencies.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Google Maven master index",
+      "url": "https://maven.google.com/master-index.xml",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Programmatic index for artifacts in Google's Maven repository.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android Studio installer redirector",
+      "url": "https://redirector.gvt1.com/edgedl/android/studio/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Google download redirector used for Android Studio distribution.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "Android Studio installer edge host",
+      "url": "https://edgedl.me.gvt1.com/edgedl/android/studio/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Google edge download host referenced by JetBrains network access documentation for Android Studio downloads.",
+      "enabled": true
+    },
+    {
+      "category": "Android Studio & Android SDK",
+      "provider": "ANDROID",
+      "name": "AndroidX developer documentation",
+      "url": "https://developer.android.com/jetpack/androidx",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official AndroidX documentation and release information.",
+      "enabled": true
+    },
+    {
+      "category": "Gradle, JVM & build infrastructure",
+      "provider": "GRADLE",
+      "name": "Gradle documentation",
+      "url": "https://docs.gradle.org/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official Gradle user manual and API documentation.",
+      "enabled": true
+    },
+    {
+      "category": "Gradle, JVM & build infrastructure",
+      "provider": "GRADLE",
+      "name": "Gradle artifact repository",
+      "url": "https://repo.gradle.org/gradle/repo/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Gradle-hosted public artifact repository.",
+      "enabled": true
+    },
+    {
+      "category": "Gradle, JVM & build infrastructure",
+      "provider": "GRADLE",
+      "name": "Gradle plugin marker repository",
+      "url": "https://plugins.gradle.org/m2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Maven-compatible endpoint for Gradle plugin artifacts.",
+      "enabled": true
+    },
+    {
+      "category": "Gradle, JVM & build infrastructure",
+      "provider": "MAVEN",
+      "name": "Maven Central primary repository",
+      "url": "https://repo1.maven.org/maven2/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Public Maven Central repository endpoint.",
+      "enabled": true
+    },
+    {
+      "category": "Gradle, JVM & build infrastructure",
+      "provider": "KOTLIN",
+      "name": "Kotlin documentation",
+      "url": "https://kotlinlang.org/docs/home.html",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official Kotlin language and tooling documentation.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains IDE downloads",
+      "url": "https://download.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official JetBrains IDE and Toolbox download host.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains download CDN",
+      "url": "https://download-cdn.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "JetBrains download content delivery host.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains plugin marketplace",
+      "url": "https://plugins.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official JetBrains IDE plugin search and update marketplace.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains plugin artifact downloads",
+      "url": "https://downloads.marketplace.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "JetBrains plugin package download host.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains resources",
+      "url": "https://resources.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "JetBrains resource host referenced by IDE network access requirements.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains account",
+      "url": "https://account.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "JetBrains account and license portal.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "JETBRAINS",
+      "name": "JetBrains update services",
+      "url": "https://data.services.jetbrains.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "JetBrains service endpoint used for product update information.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "VSCODE",
+      "name": "Visual Studio Code",
+      "url": "https://code.visualstudio.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Official Visual Studio Code product and documentation portal.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "VSCODE",
+      "name": "Visual Studio Marketplace",
+      "url": "https://marketplace.visualstudio.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Visual Studio extension and editor marketplace.",
+      "enabled": true
+    },
+    {
+      "category": "IDE platforms & extension marketplaces",
+      "provider": "VSCODE",
+      "name": "Visual Studio Code update service",
+      "url": "https://update.code.visualstudio.com/",
+      "test_type": "dns_tcp_https_tls",
+      "description": "Visual Studio Code update distribution service.",
+      "enabled": true
+    }
+  ]
+}

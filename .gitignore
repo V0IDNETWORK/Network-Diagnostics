@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
+reports/
+network-diagnostics-report.json
+network-diagnostics-report.csv
+.DS_Store
+Thumbs.db
